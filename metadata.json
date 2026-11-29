@@ -1,0 +1,6 @@
+{
+  "name": "Claude Certification Study & Tutorial Tool",
+  "description": "Local Node.js and GitHub-publishable interactive study guide, architecture sandbox, mock exam simulator, flashcards, and 30-day tracker for Anthropic Claude certifications (CCAO-F, CCDV-F, CCAR-F, CCAR-P).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
